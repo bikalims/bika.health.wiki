@@ -15,7 +15,7 @@ The current release of Bika Health hangs from Bika LIMS 3.1 version. Substantial
 
 If you haven't already done, **we recommend Test and Production LIMS instances per site**. The test server is used for acceptance and testing of future upgrades, and thereafter training and 'e-learning' where users can familiarise themselves with the system without interrupting the production environment.
 
-Each institution uses Bika Health in unique ways to meet the needs of their lab. Institutions have numerous customizations and integrations, and users prioritize the use of different tools in their instances for many different purposes. Therefore, with each new release, it is essential that you test Bika Health against your institution's unique requirements.
+Each institution uses Bika Health in unique ways to meet the needs of their lab. Institutions have numerous customizations and integrations, and users prioritize the use of different tools in their instances for many different purposes. Therefore, with each new release, **it is essential that you test Bika Health against your institution's unique requirements**.
 
 ### Backup your Bika LIMS instance
 **TODO** - Refer to generic Bika LIMS documentation
