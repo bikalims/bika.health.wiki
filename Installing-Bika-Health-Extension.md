@@ -1,4 +1,4 @@
-You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · [Developing Bika LIMS](https://github.com/bikalabs/Bika-LIMS/wiki/Developing-Bika-LIMS) · Creating an Instrument Import Interface
+You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · Installing Bika Health Extension
 ***
 ### Table of Contents
 1. [Introduction](#introduction)
