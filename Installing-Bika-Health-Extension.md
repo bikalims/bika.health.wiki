@@ -17,7 +17,16 @@ Bika Health is an extension for [Bika LIMS](http://github.com/bikalabs/Bika-LIMS
 
   **Be sure to use the release/3.1 branch (step 4)**
 
-2. Edit de buildout.cfg and add the bika.health's egg and source 
+2. Downloading Bika Health
+
+```bash
+$ cd ../bika/zinstance
+$ git clone -b develop http://github.com/bikalabs/Bika-LIMS.git src/bika.lims
+```
+
+In this recipe, the Bika Health develop branch is used, which is currently the preferred version for production environments. It will replace master branch in short.
+
+3. Edit de buildout.cfg and add the bika.health's egg and source 
 
   ```
    eggs = 
