@@ -6,7 +6,7 @@ You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · Upgrading 
 3. [Test and Production LIMS instances](#test-and-production-lims-instances)
 4. [Data migration and changes](#data-migration-and-changes)
 5. [Upgrading Bika Health](#upgrading-bika-health)
-6. [Known issues](#known-issues)
+6. [Frequently Asked Questions](#frequently-asked-questions)
 
 ***
 
