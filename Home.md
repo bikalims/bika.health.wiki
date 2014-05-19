@@ -4,7 +4,7 @@ Bika Health is an extension for [Bika LIMS](http://github.com/bikalabs/Bika-LIMS
 
 ***
 ### [Upgrading Bika Health from earlier versions](https://github.com/bikalabs/bika.health/wiki/Upgrading-Bika-Health-Extension)
-The current release of Bika Health hangs from Bika LIMS 3.1 version. Substantial architecture and code refactoring have been done since the latest version used by Bika Health. This might cause issues and **we insistently advise to backup your current instance before doing any upgrade**. [Further information](https://github.com/bikalabs/bika.health/wiki/Upgrading-Bika-Health-Extension)
+The current release of Bika Health hangs from Bika LIMS 3.1 version. Substantial architecture and code refactoring have been done since the latest version used by Bika Health. This might cause issues and **we insistently advise to backup your current instance before doing any upgrade**.
 
 ### [Installing Bika Health Extension](https://github.com/bikalabs/bika.health/wiki/Installing-Bika-Health-Extension)
 Bika Health can be installed on Windows, Mac OS X, Linux, BSD and other platforms.
