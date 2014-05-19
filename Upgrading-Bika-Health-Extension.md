@@ -47,3 +47,17 @@ See [2. Will Bika Health continue using my current database?](#2.-will-bika-heal
 
 ####2. Will Bika Health continue using my current database?
 When you upgrade from one version to a later version, Bika LIMS will continue using the same database as before. The upgrade process will update the database table structure so that it is compatible with the new version of Bika LIMS and Bika Health. However, this means signatures from some entities might be changed, as well as its behavior. Bika LIMS (and Bika Health) uses upgrade steps to ensure the compatibility, but maybe the new features and behavior don't fit well with your needs. Please, check the list of new features, caveats and new data model before doing the upgrade.
+
+####3. How can I tell the version of Bika Health I am using?
+If you have installed Bika Health using the git repository, the easiest way is to run the following git command inside src/bika.lims and src/bika.health:
+```bash
+$ git log -n 1
+```
+It will display the current commit (hash) from the repository your current instance hangs from:
+```
+commit 5cd861e607e27f2134cf0de86798cfef9377ebbe
+Author: Campbell <campbell@·······.com>
+Date:   Fri May 16 15:11:08 2014 +0200
+
+    Fix for retraction workflow: missing emails
+```
