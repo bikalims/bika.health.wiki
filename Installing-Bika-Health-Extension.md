@@ -19,10 +19,10 @@ Bika Health is an extension for [Bika LIMS](http://github.com/bikalabs/Bika-LIMS
 Be sure to use the release/3.1 branch (**step 4**)
 
 #### 2. Downloading Bika Health
-In this recipe, the Bika Health develop branch is used, which is currently the preferred version for production environments. It will replace master branch in short.
+In this recipe, the Bika Health release/3.1 branch is used, which is currently the preferred version for production environments. It will replace master branch in short.
 
 ```bash
-$ git clone -b develop http://github.com/bikalabs/bika.health.git src/bika.health
+$ git clone -b release/3.1 http://github.com/bikalabs/bika.health.git src/bika.health
 ```
 
 #### 3. Edit de buildout.cfg
