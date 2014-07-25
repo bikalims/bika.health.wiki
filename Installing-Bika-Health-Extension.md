@@ -2,7 +2,8 @@ You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · Installing
 ***
 ### Table of Contents
 1. [Introduction](#introduction)
-2. [Step-by-step Installation](#step-by-step-installation)
+2. [Installing Bika Health](#installing-bika-health)
+3. [Upgrading Bika Health](#upgrading-bika-health)
 
 ***
 
@@ -10,37 +11,23 @@ You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · Installing
 
 Bika Health is an extension for [Bika LIMS](http://github.com/bikalabs/Bika-LIMS) developed specifically for health care laboratories, with patient samples and clinical cases the central elements in the lab workflow. Bika Health can be installed on Windows, Mac OS X, Linux, BSD and other platforms.
 
-**This document describes how to install Bika Health using [Bika LIMS 3.1](https://github.com/bikalabs/Bika-LIMS/tree/release/3.1), which is the recommended version of Bika LIMS to be used with this extension on production environments.** You can either use the latest [Bika LIMS (develop)](https://github.com/bikalabs/Bika-LIMS/tree/develop) branch at your own risk.
-***
-### Step by step installation
+### Installing Bika Health
 
-#### 1. Follow the steps 1 to 5 from [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation).
+Follow the same steps described in [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation), but
 
-Be sure to use the release/3.1 branch (**step 4**)
+**on the step 3, add the egg** `bika.health` **in the buildout.cfg instead of** `bika.lims`. 
 
-#### 2. Downloading Bika Health
-In this recipe, the Bika Health release/3.1 branch is used, which is currently the preferred version for production environments. It will replace master branch in short.
-
-```bash
-$ git clone -b release/3.1 http://github.com/bikalabs/bika.health.git src/bika.health
+Buildout will download the required version of bika.lims, as well as other dependencies.
+The `eggs` section might look like:
+```
+eggs =
+    Plone
+    Pillow
+    bika.health
 ```
 
-#### 3. Edit de buildout.cfg
-Open the buildout.cfg (in zinstance dir) and add the bika.health's egg and source 
-  ```
-   eggs = 
-       Plone
-       Pillow
-       bika.lims
-       bika.health
+### Upgrading Bika Health
 
-   develop =
-       src/bika.lims
-       src/bika.health
-```
-
-#### 4. Follow the steps 6 to 8 from [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation). 
-On [step 9](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation#9-add-the-plone-instance-with-bika-lims-extension), ensure that only **Bika Health is checked**.
-
+Follow the same steps described in [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation) for upgrading Bika LIMS.
 
 
