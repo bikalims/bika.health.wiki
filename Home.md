@@ -7,3 +7,5 @@ Bika Health is an extension for [Bika LIMS](http://github.com/bikalabs/Bika-LIMS
 Bika Health can be installed on Windows, Mac OS X, Linux, BSD and other platforms.
 
 
+### [Bika Health top level Entity Relation Diagram (ERD)](https://github.com/bikalabs/bika.health/wiki/Top-level-ERD)
+Sans clinical cases and recent updates.
