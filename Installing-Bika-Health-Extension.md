@@ -26,8 +26,21 @@ eggs =
     bika.health
 ```
 
+**IMPORTANT. Only for Bika Health 3.1.5**
+
+Bika Health is an extension of Bika LIMS, so the buildout will download the latest version of Bika LIMS automatically. Bika Health 3.1.5 is not compatible with Bika LIMS > 3.1.5, so you need to set manually which version of Bika LIMS must be downloaded. Inside the buildout.cfg's *versions* section:
+
+```
+[versions]
+...
+bika.lims = 3.1.5
+```
+
 ### Upgrading Bika Health
 
 Follow the same steps described in [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation) for upgrading Bika LIMS.
+
+
+
 
 
