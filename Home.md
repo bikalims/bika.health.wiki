@@ -9,7 +9,7 @@
 Bika Health LIS is a Plone extension that adds health care functionality to [Bika LIMS](http://github.com/bikalabs/Bika-LIMS)'s industry standard Micro-Biology and Chemistry. Patients, Doctors, Referring Institutes, Clinical Cases, medical history, interfaces with clinical instruments and EMR or hospital systems. In Bika Health LIS, patient samples and clinical cases are the central elements in the lab workflow.
 
 ### Current release
-**Bika Health 3.1.6** · 2015-02-27 · [Read more](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-Health-3.1.6)
+**Bika Health 3.1.6** · 2015-02-27 · [Read more](https://github.com/bikalabs/bika.health/wiki/Bika-Health-3.1.6)
 
 ### User documentation
 - [Introduction to Bika Health](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual/introduction-to-bika-health) at [Bika LIMS user manual](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual)
