@@ -1,4 +1,4 @@
-You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · [Changelog](https://github.com/bikalabs/bika.health/wiki/changelog) · Bika LIMS 3.1.6
+You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · [Changelog](https://github.com/bikalabs/bika.health/wiki/changelog) · Bika Health 3.1.6
 ***
 
 Bika Health LIS 3.1.6 is a new [minor release](https://github.com/bikalabs/Bika-LIMS/wiki/Release-cycle).
