@@ -6,10 +6,14 @@
 ##### If you are a student wishing to participate, please visit the **[Bika's GSoC 2015 Wiki Page](https://github.com/bikalabs/Bika-LIMS/wiki/GSoC-2015)**!
 
 ***
-Bika Health LIS is a Plone extension that adds health care functionality to [Bika LIMS](http://github.com/bikalabs/Bika-LIMS)'s industry standard Micro-Biology and Chemistry. Patients, Doctors, Referring Institutes, Clinical Cases, medical history, interfaces with clinical instruments and EMR or hospital systems. In Bika Health LIS, patient samples and clinical cases are the central elements in the lab workflow.
+**Bika Health LIS** is a Plone extension that adds health care functionality to [Bika LIMS](http://github.com/bikalabs/Bika-LIMS)'s industry standard Micro-Biology and Chemistry. Patients, Doctors, Referring Institutes, Clinical Cases, medical history, interfaces with clinical instruments and EMR or hospital systems. In Bika Health LIS, patient samples and clinical cases are the central elements in the lab workflow.
 
 ### Current release
 **Bika Health 3.1.6** · 2015-02-27 · [Read more](https://github.com/bikalabs/bika.health/wiki/Bika-Health-3.1.6)
+
+3.1.x codename: Naringenin
+
+[Naringenin](http://en.wikipedia.org/wiki/Naringenin) is a flavanone, a typeof flavonoid, that is considered to have a bioactive effect on human health as antioxidant, free radical scavenger, anti-inflammatory, carbohydrate metabolism promoter, and immune system modulator. It is the predominant flavanone in grapefruit.
 
 ### User documentation
 - [Introduction to Bika Health](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual/introduction-to-bika-health) at [Bika LIMS user manual](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual)
