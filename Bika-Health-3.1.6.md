@@ -2,7 +2,7 @@ You are here: [Home](https://github.com/bikalabs/bika.health/wiki) · [Changelog
 ***
 
 Bika Health LIS 3.1.6 is a new [minor release](https://github.com/bikalabs/Bika-LIMS/wiki/Release-cycle).
-Small features and enhancements, alternative invoice workflow, medical insurance, printable worksheets, batch management, eight new instrument interfaces, all the [enhancements inherited from Bika LIMS 3.1.7](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-3.1.7) and bug fixes are included.
+Small features and enhancements, alternative invoice workflow, medical insurance, printable worksheets, batch management, eight new instrument interfaces, all the [enhancements inherited from Bika LIMS 3.1.7](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-3.1.7#tickets-closed) and bug fixes are included.
 
 ###Thank you
 
