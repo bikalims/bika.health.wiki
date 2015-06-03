@@ -1,7 +1,5 @@
 [**Home**](http://github.com/bikalabs/Bika-LIMS/wiki)
 
-[**GSoC 2015 Ideas list**](http://github.com/bikalabs/Bika-LIMS/wiki/GSoC-2015)
-
 [**Bika OS LIMS Collective**](http://www.bikalims.org)
 
 **User Documentation**
