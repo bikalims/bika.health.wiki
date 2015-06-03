@@ -1,11 +1,3 @@
-
-***
-<img alt="Google Summer of Code 2015" align="right" src="http://naralabs.com/images/gsoc2015.jpg">
-##### The **[Bika Open Source LIMS Collective](http://bikalims.org) applied to participate as mentoring organisation in the [2105 Google Summer of Code initiative](https://www.google-melange.com/gsoc/homepage/google/gsoc2015)**, GSoC 2015, offering students stipends for coding on open source projects. 
-
-##### If you are a student wishing to participate, please visit the **[Bika's GSoC 2015 Wiki Page](https://github.com/bikalabs/Bika-LIMS/wiki/GSoC-2015)**!
-
-***
 **Bika Health LIS** is a Plone extension that adds health care functionality to [Bika LIMS](http://github.com/bikalabs/Bika-LIMS)'s industry standard Micro-Biology and Chemistry. Patients, Doctors, Referring Institutes, Clinical Cases, medical history, interfaces with clinical instruments and EMR or hospital systems. In Bika Health LIS, patient samples and clinical cases are the central elements in the lab workflow.
 
 ### Current release
