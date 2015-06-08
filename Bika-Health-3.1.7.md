@@ -16,7 +16,9 @@ You can change this behaviour by enabling "Display a Detection Limit selector" a
 
 ###Upgrade instructions
 
-Bika Health 3.1.7 is a minor release, and there is no need for further changes or modifications elsewhere in the Bika Health instance. If your instance to be updated has been customised, please review whether the customisations are affected by the update by checking the [CHANGELOG.txt file published with the release](https://raw.githubusercontent.com/bikalabs/bika.health/3.1.7/docs/CHANGELOG.txt).
+Bika Health 3.1.7 is a minor release, and there is no need for further changes or modifications elsewhere in the Bika Health instance. If your instance to be updated has been customised, please review whether the customisations are affected by the update by checking the [CHANGELOG.txt file published with the release](https://raw.githubusercontent.com/bikalabs/bika.health/3.1.7/docs/CHANGELOG.txt). 
+
+**[Review carefully the release notes and upgrade instructions for Bika LIMS 3.1.8](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-3.1.8)**.
 
 See [Installing/Upgrading Bika Health LIS extension](https://github.com/bikalabs/bika.health/wiki/Installing-Bika-Health-Extension)
 
