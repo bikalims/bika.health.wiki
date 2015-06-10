@@ -1,4 +1,4 @@
-[**Home**](http://github.com/bikalabs/Bika-LIMS/wiki)
+[**Home**](http://github.com/bikalabs/bika.health/wiki)
 
 [**Bika OS LIMS Collective**](http://www.bikalims.org)
 
