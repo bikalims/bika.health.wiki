@@ -28,6 +28,8 @@ eggs =
     bika.health
 ```
 
+***
+
 ### Upgrading to Bika Health 3.1.7
 
 Bika Health 3.1.7 requires Bika LIMS 3.1.8 (released on 2015/06/03).
@@ -63,6 +65,8 @@ As a 'minor' release, this is a safe upgrade (see [Bika's Release Cycle](https:/
     ```
 5. Follow the same steps described in [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation) for upgrading Bika LIMS.
 
+***
+
 ### Upgrading to Bika Health 3.1.6
 
 Bika Health 3.1.6 requires Bika LIMS 3.1.7 (released on 2015/02/26).
@@ -91,6 +95,8 @@ As a 'minor' release, this is a safe upgrade (see [Bika's Release Cycle](https:/
     raven = 4.0.4
     ```
 2. Follow the same steps described in [Bika LIMS installation guide](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation) for upgrading Bika LIMS.
+
+***
 
 ### Upgrading to Bika Health 3.1.5
 
