@@ -6,7 +6,7 @@ A [Plone](http://plone.org/) extension that **adds health care functionality to 
 
 
 ### Current release
-**Bika Health 3.1.7** · 2015-06-09 · [Read more](https://github.com/bikalabs/bika.health/wiki/Bika-Health-3.1.7)
+**Bika Health 3.1.8** · 2015-11-03 · [Read more](https://github.com/bikalabs/bika.health/wiki/Bika-Health-3.1.8)
 
 3.1.x codename: Naringenin
 
