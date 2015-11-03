@@ -1,6 +1,6 @@
 ### Bika Health LIS
 
-<img alt="Bika Health Workflow Diagram" align="right" width="300" src="https://raw.githubusercontent.com/bikalabs/bika.health/master/bika/health/skins/bika_health/health-workflow-diagram.png">
+<img alt="Bika Health Workflow Diagram" align="right" width="300" src="https://raw.githubusercontent.com/bikalabs/bika.health/3.1.8/bika/health/skins/bika_health/health-workflow-diagram.jpg">
 
 A [Plone](http://plone.org/) extension that **adds health care functionality to [Bika LIMS](http://github.com/bikalabs/Bika-LIMS/wiki)**'s industry standard Micro-Biology and Chemistry. Patients, Doctors, Referring Institutes, Clinical Cases, medical history, interfaces with clinical instruments and EMR or hospital systems. In Bika Health LIS, patient samples and clinical cases are the central elements in the lab workflow.
 
